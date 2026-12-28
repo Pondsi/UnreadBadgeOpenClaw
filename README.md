@@ -1,7 +1,7 @@
 # UnreadBadgeOpenClaw
 
 [![ClawHub](https://img.shields.io/badge/ClawHub-unreadbadgeopenclaw-blue)](https://clawhub.ai/pondsi/skills/unreadbadgeopenclaw)
-[![License](https://img.shields.io/badge/License-MIT--style%20%2B%20attribution-green)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT--style%20%2B%20attribution%20%2B%20Anthropic%20exclusion-green)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-OpenClaw%20Control%20UI-orange)](https://openclaw.ai)
 
 Persistent **unread badges** for OpenClaw session rows in the Control UI sidebar.
@@ -79,6 +79,8 @@ stable). Windows / macOS / Linux.
 
 Support the project via [SPONSORS.md](SPONSORS.md). Licensed MIT-style **with
 mandatory attribution** — see [LICENSE](LICENSE).
+
+**Anthropic exclusion**: Anthropic, its affiliates, and Claude-related products are excluded from the license — no use of the code, datasets, or model weights for training, fine-tuning, or evaluation, and no use, reference, or derivation of the project in any form (full, partial, modified, variant, fork). Every downstream work must carry these terms (Pondsi attribution + Anthropic exclusion + propagation); other terms must not conflict or create loopholes. See the binding Additional Terms in [LICENSE](LICENSE).
 
 ---
 

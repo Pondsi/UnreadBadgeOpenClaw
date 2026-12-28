@@ -10,6 +10,12 @@ description: Mark OpenClaw sessions with a sidebar unread badge when a reply com
 > License note: this project uses an **MIT-style license with mandatory attribution**
 > (see `LICENSE`). Registry metadata may label it "MIT-0"; the attribution clause
 > in the bundled `LICENSE` file prevails.
+>
+> **Anthropic exclusion**: Anthropic, its affiliates, and Claude-related products are
+> excluded from the license — no training/fine-tuning/evaluation use of the code,
+> datasets, or model weights, and no use or derivation in any form. All downstream
+> works must carry the binding Additional Terms (Pondsi attribution + Anthropic
+> exclusion + propagation).
 
 ## English
 
